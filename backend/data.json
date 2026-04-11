@@ -1,0 +1,242 @@
+{
+  "events": [
+    {
+      "id": "613349ab-d44c-466c-af93-febafd8e630c",
+      "title": "fulsatck event ",
+      "date": "2121-11-12",
+      "category": "Technical",
+      "description": "ohohohoho",
+      "participantsCount": 6,
+      "capacity": 30,
+      "status": "upcoming"
+    },
+    {
+      "id": "1",
+      "title": "React Workshop",
+      "date": "2026-03-15",
+      "category": "Technical",
+      "description": "Learn advanced React patterns and best practices",
+      "participantsCount": 29,
+      "capacity": 30,
+      "status": "upcoming"
+    },
+    {
+      "id": "2",
+      "title": "Career Fair 2026",
+      "date": "2026-03-20",
+      "category": "Career",
+      "description": "Meet with top employers and explore opportunities",
+      "participantsCount": 153,
+      "capacity": 200,
+      "status": "upcoming"
+    },
+    {
+      "id": "3",
+      "title": "Hackathon Finals",
+      "date": "2026-02-28",
+      "category": "Competition",
+      "description": "24-hour coding competition with amazing prizes",
+      "participantsCount": 48,
+      "capacity": 50,
+      "status": "ongoing"
+    },
+    {
+      "id": "4",
+      "title": "AI/ML Seminar",
+      "date": "2026-04-10",
+      "category": "Technical",
+      "description": "Explore the latest in AI and Machine Learning",
+      "participantsCount": 35,
+      "capacity": 40,
+      "status": "upcoming"
+    },
+    {
+      "id": "5",
+      "title": "Leadership Summit",
+      "date": "2026-02-20",
+      "category": "Development",
+      "description": "Develop your leadership and communication skills",
+      "participantsCount": 60,
+      "capacity": 60,
+      "status": "completed"
+    }
+  ],
+  "participants": [
+    {
+      "id": "6220f9ca-c0b3-4ed9-9145-19dcede83121",
+      "name": "fucll all",
+      "email": "full@gmail.com",
+      "eventId": "2",
+      "registeredAt": "2026-04-08T05:26:32.600Z",
+      "status": "confirmed"
+    },
+    {
+      "id": "573a7487-27a7-46ff-b83e-308b87e085aa",
+      "name": "fucll all",
+      "email": "full@gmail.com",
+      "eventId": "2",
+      "registeredAt": "2026-04-08T05:26:31.996Z",
+      "status": "confirmed"
+    },
+    {
+      "id": "c941ea06-d8f3-479f-9785-c54c5299e9a9",
+      "name": "fucll all",
+      "email": "full@gmail.com",
+      "eventId": "2",
+      "registeredAt": "2026-04-08T05:26:31.125Z",
+      "status": "confirmed"
+    },
+    {
+      "id": "a0a70a7a-17ba-48e0-af7e-fd0be0f8ee65",
+      "name": "johan",
+      "email": "hjohna@gmail.com",
+      "eventId": "613349ab-d44c-466c-af93-febafd8e630c",
+      "registeredAt": "2026-04-08T05:21:53.520Z",
+      "status": "confirmed"
+    },
+    {
+      "id": "f97d5322-e3f7-445f-9ec4-545a76ca885d",
+      "name": "johan",
+      "email": "johan@gmail.com",
+      "eventId": "613349ab-d44c-466c-af93-febafd8e630c",
+      "registeredAt": "2026-04-08T05:18:50.597Z",
+      "status": "confirmed"
+    },
+    {
+      "id": "2a3bba9f-fbdd-4d56-af2d-31cf5f145bb1",
+      "name": "johan ",
+      "email": "johna@gmai.com",
+      "eventId": "1",
+      "registeredAt": "2026-04-08T05:17:51.456Z",
+      "status": "confirmed"
+    },
+    {
+      "id": "eff1ca1e-edac-4bf9-ac47-9e3dc6e133cf",
+      "name": "johan ",
+      "email": "johna@gmai.com",
+      "eventId": "1",
+      "registeredAt": "2026-04-08T05:17:50.969Z",
+      "status": "confirmed"
+    },
+    {
+      "id": "9fa13705-7b7d-4275-a0a2-eef601bdcd21",
+      "name": "johan ",
+      "email": "johna@gmai.com",
+      "eventId": "1",
+      "registeredAt": "2026-04-08T05:17:51.934Z",
+      "status": "confirmed"
+    },
+    {
+      "id": "cdbef530-d314-40c1-a255-73651573fa07",
+      "name": "johan ",
+      "email": "johna@gmai.com",
+      "eventId": "1",
+      "registeredAt": "2026-04-08T05:17:52.206Z",
+      "status": "confirmed"
+    },
+    {
+      "id": "dc93ba7c-4f3c-4a18-925a-7193a2419b40",
+      "name": "johan ",
+      "email": "johna@gmai.com",
+      "eventId": "1",
+      "registeredAt": "2026-04-08T05:17:50.002Z",
+      "status": "confirmed"
+    },
+    {
+      "id": "56bdcb8a-8c22-491c-8d14-7d034a0fd87d",
+      "name": "johan",
+      "email": "john@gmail.com",
+      "eventId": "613349ab-d44c-466c-af93-febafd8e630c",
+      "registeredAt": "2026-04-08T05:16:52.946Z",
+      "status": "confirmed"
+    },
+    {
+      "id": "7fbefe27-14bc-4a96-8f6b-de2c40993ab5",
+      "name": "johan",
+      "email": "john@gmail.com",
+      "eventId": "613349ab-d44c-466c-af93-febafd8e630c",
+      "registeredAt": "2026-04-08T05:16:51.122Z",
+      "status": "confirmed"
+    },
+    {
+      "id": "55b75304-6596-4cb4-bae1-6bc6e9afca43",
+      "name": "johan",
+      "email": "john@gmail.com",
+      "eventId": "613349ab-d44c-466c-af93-febafd8e630c",
+      "registeredAt": "2026-04-08T05:16:51.699Z",
+      "status": "confirmed"
+    },
+    {
+      "id": "a05fd44c-6266-4ba6-8540-cd4bd5373f10",
+      "name": "johan",
+      "email": "john@gmail.com",
+      "eventId": "613349ab-d44c-466c-af93-febafd8e630c",
+      "registeredAt": "2026-04-08T05:16:49.362Z",
+      "status": "confirmed"
+    },
+    {
+      "id": "1",
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "eventId": "1",
+      "registeredAt": "2026-02-10",
+      "status": "confirmed"
+    },
+    {
+      "id": "2",
+      "name": "Bob Smith",
+      "email": "bob@example.com",
+      "eventId": "1",
+      "registeredAt": "2026-02-11",
+      "status": "confirmed"
+    },
+    {
+      "id": "3",
+      "name": "Carol Williams",
+      "email": "carol@example.com",
+      "eventId": "2",
+      "registeredAt": "2026-02-12",
+      "status": "pending"
+    },
+    {
+      "id": "4",
+      "name": "David Brown",
+      "email": "david@example.com",
+      "eventId": "3",
+      "registeredAt": "2026-02-13",
+      "status": "confirmed"
+    },
+    {
+      "id": "5",
+      "name": "Emma Davis",
+      "email": "emma@example.com",
+      "eventId": "1",
+      "registeredAt": "2026-02-14",
+      "status": "confirmed"
+    },
+    {
+      "id": "6",
+      "name": "Frank Miller",
+      "email": "frank@example.com",
+      "eventId": "2",
+      "registeredAt": "2026-02-15",
+      "status": "confirmed"
+    },
+    {
+      "id": "7",
+      "name": "Grace Wilson",
+      "email": "grace@example.com",
+      "eventId": "4",
+      "registeredAt": "2026-02-16",
+      "status": "confirmed"
+    },
+    {
+      "id": "8",
+      "name": "Henry Moore",
+      "email": "henry@example.com",
+      "eventId": "3",
+      "registeredAt": "2026-02-17",
+      "status": "pending"
+    }
+  ]
+}
